@@ -28,7 +28,7 @@
 - Niebla de guerra: restricción de la información del jugador y de la IA a lo que sus sensores detectan.
 - Estado de creencia (belief state): estimación probabilística que la IA mantiene sobre la posición y velocidad de las flotas enemigas.
 - EKF: Filtro de Kalman Extendido (Extended Kalman Filter).
-- IPC: comunicación entre procesos (Inter-Process Communication). El mecanismo concreto es ??????
+- IPC: comunicación entre procesos (Inter-Process Communication). El mecanismo concreto es memoria compartida y `SOCK_SEQPACKET`
 - SoA: Structure of Arrays, disposición de datos por columnas en memoria contigua.
 - GC: recolector de basura de .NET (Garbage Collector).
 
@@ -46,12 +46,12 @@ El sistema se compone de dos procesos. C# contiene la simulación, el motor del 
 ## Supuestos y dependencias
 - Hardware:
     - CPU x86-64 con soporte AVX2
-    - Mínimo 2 núcleos físicos
+    - Mínimo 1 núcleo físico
     - Memoria RAM: 512 MB
 - Software:
     - .NET 10
     - Python 3.12+ con Pygame
-    - Sistema operativo objetivo: Linux
+    - Sistema operativo objetivo: GNU/Linux
 
 # 3. Requisitios funcionales
 ## Gestión de flotas y movimiento (RF-MOV)
