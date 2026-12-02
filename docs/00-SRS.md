@@ -82,8 +82,7 @@ El sistema se compone de dos procesos. C# contiene la simulación, el motor del 
 ## Inteligencia Artificial (RF-IA)
 - RF-IA-01: La IA debe mantener un estado de creencia por cada flota enemiga, con estimación de posición, velocidad y su matriz de covarianza. Debe predecir el estado en cada tick con la dinámica del modelo (incluida la gravedad) y actualizarlo con un Filtro de Kalman Extendido ante cada nueva lectura de radar.
 - RF-IA-02: La IA solo puede usar su estado de creencia y la información que el jugador humano podría obtener con sus propios sensores. Tiene prohibido leer variables ocultas del estado real. Esta restricción debe garantizarse por arquitectura (la IA recibe una vista filtrada del estado, no el estado completo), no solo por convención.
-- RF-IA-03: La IA solo puede usar su estado de creencia y la información que el jugador humano podría obtener con sus propios sensores. Tiene prohibido leer variables ocultas del estado real. Esta restricción debe garantizarse por arquitectura (la IA recibe una vista filtrada del estado, no el estado completo), no solo por convención.
-- RF-IA-04: Las distribuciones de probabilidad de la IA deben estar disponibles para la telemetría (RIE-UI-02).
+- RF-IA-03: Las distribuciones de probabilidad de la IA deben estar disponibles para la telemetría (RIE-UI-02).
 
 ## Control de usuario (RF-CTL)
 - RF-CTL-01: El jugador debe poder seleccionar unidades con el mouse, individualmente (clic) o por área (arrastre), y cancelar la orden en curso de las unidades seleccionadas.
@@ -177,7 +176,7 @@ F y H son los jacobianos de f y h respecto al estado.
 - La teoría de la renovación y los procesos regenerativos describen sistemas que se reinician tras cada evento. Aquí el modelo es de deterioro monótono, por lo que esa teoría sirve como contraste y no como base del modelo.
 - La probabilidad p de destrucción por colisión es función de la velocidad relativa y de la clase de blindaje, a definir.
 ### A.5 Criterio de exploración basado en información
-El README menciona la "divergencia de Fisher-Rho". Este término no corresponde a una métrica estándar identificable, por lo que debe definirse con precisión antes de implementar RF-IA-03. Candidatas a evaluar: la información de Fisher de la medición radar o una divergencia entre distribuciones de creencia.
+Con el modelo de A.3 linealizado alrededor de la estimación, una medición aporta la información Hᵀ R⁻¹ H. El EKF ya contiene esta información de forma implícita, porque en forma de información P⁻¹_post ≈ P⁻¹ + Hᵀ R⁻¹ H. Tiene forma cerrada, es barata, determinista y no consume el generador aleatorio. Para convertirla en un escalar se usa la traza (criterio A-óptimo).
  
 ## Apéndice B: Ciclo de vida de un tick
  
