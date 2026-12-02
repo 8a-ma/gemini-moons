@@ -8,5 +8,3 @@ Los snapshots de estado se transportarán por memoria compartida con triple buff
 El canal único se descartó porque, con un Snapshot que se encola, un Python lento obliga al kernel a acumular mensajes, y eso viola RIE-SW-07 sin una política de descarte explícita.
 
 Esto conlleva a mantener 2 IPC, gestionar la limpieza de la memoria compartida en `/dev/shm` si C# cae, por definir una política en caso de que C# se caiga pero Python continue existiendo y un desconocimiento actual del valor de una snapshot. Si el costo medido de publicación más serialización supera 2 ms con 5000 entidades, se reabre esta decisión.
-
-# Política de caida de C# con Python viviendo
