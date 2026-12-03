@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GeminiMoons.Core/GeminiMoons.Core.csproj" />
+    <Project Path="src/GeminiMoons.Host/GeminiMoons.Host.csproj" />
+    <Project Path="src/GeminiMoons.Simulation/GeminiMoons.Simulation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GeminiMoons.Core.Tests/GeminiMoons.Core.Tests.csproj" />
+    <Project Path="tests/GeminiMoons.Simulation.Tests/GeminiMoons.Simulation.Tests.csproj" />
+  </Folder>
+</Solution>
