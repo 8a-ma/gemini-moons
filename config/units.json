@@ -1,0 +1,30 @@
+{
+    "deus_ex_machina": {
+        "attack": 100,
+        "defence": 100,
+        "health": 100,
+        "max_velocity": 100,
+        "acceleration": 100
+    },
+    "battleship": {
+        "attack": 40,
+        "defence": 70,
+        "health": 100,
+        "max_velocity": 10,
+        "acceleration": 1
+    },
+    "cruise_ship": {
+        "attack": 20,
+        "defence": 40,
+        "health": 100,
+        "max_velocity": 25,
+        "acceleration": 2
+    },
+    "explorer_ship": {
+        "attack": 5,
+        "defence": 10,
+        "health": 100,
+        "max_velocity": 40,
+        "acceleration": 4
+    }
+}

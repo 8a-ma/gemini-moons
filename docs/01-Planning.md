@@ -1,5 +1,5 @@
 1. Base simulación y configuración
-    - [ ] Parámetros en archivos de configuración (RNF-OBS-03)
+    - [~] Parámetros en archivos de configuración (RNF-OBS-03)
     - [ ] Semilla y registro de la semilla de cada partida (RF-PAR-01, RF-PAR-02)
     - [ ] Tick fijo de 1/30 s, determinista (RF-MOV-02, RNF-CON-02)
     - [ ] Buffers preasignados y estructuras SoA (RNF-MEM-02, RNF-MEM-03)
