@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\GeminiMoons.Simulation\GeminiMoons.Simulation.csproj" />
+    <None Include="..\..\..\config\*.json" Link="config\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <PropertyGroup>
