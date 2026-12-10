@@ -1,23 +1,29 @@
 {
     "battleship": {
-        "attack": 40,
-        "defence": 70,
-        "health": 100,
-        "max_velocity": 10,
-        "acceleration": 1
+        "mass_kg": 50.0,
+        "armor": 70,
+        "fire_rate_shots_per_s": 4,
+        "max_velocity_mps": 10.0,
+        "broadcast_range_m": 100.0,
+        "detection_range_m": 1000.0,
+        "acceleration_mps2": 1.0
     },
     "cruise_ship": {
-        "attack": 20,
-        "defence": 40,
-        "health": 100,
-        "max_velocity": 25,
-        "acceleration": 2
+        "mass_kg": 35.0,
+        "armor": 40,
+        "fire_rate_shots_per_s": 2,
+        "max_velocity_mps": 25.0,
+        "broadcast_range_m": 100.0,
+        "detection_range_m": 1000.0,
+        "acceleration_mps2": 2.0
     },
     "explorer_ship": {
-        "attack": 5,
-        "defence": 10,
-        "health": 100,
-        "max_velocity": 40,
-        "acceleration": 4
+        "mass_kg": 10.0,
+        "armor": 20,
+        "fire_rate_shots_per_s": 1,
+        "max_velocity_mps": 40.0,
+        "broadcast_range_m": 100.0,
+        "detection_range_m": 1000.0,
+        "acceleration_mps2": 4.0
     }
 }

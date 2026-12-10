@@ -1,29 +1,11 @@
 {
     "deus_ex_machina": {
-        "mass": {
-            "value": 100,
-            "unit": "kilogram"
-        },
+        "mass_kg": 100.0,
         "armor": 100,
-        "rate_fire": {
-            "value": 100,
-            "unit": "shots_per_second"
-        },
-        "max_velocity": {
-            "value": 100,
-            "unit": "meter_per_sec"
-        },
-        "broadcast_range": {
-            "value": 100,
-            "unit": "meter"
-        },
-        "detection_range": {
-            "value": 100,
-            "unit": "meter"
-        },
-        "acceleration": {
-            "value": 20,
-            "unit": "meter_per_square_second"
-        }
+        "fire_rate_shots_per_s": 10.0,
+        "max_velocity_mps": 100.0,
+        "broadcast_range_m": 100.0,
+        "detection_range_m": 1000.0,
+        "acceleration_mps2": 10.0
     }
 }
