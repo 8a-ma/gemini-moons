@@ -1,5 +1,5 @@
 {
-    "tick_ms": 33.3, 
+    "tick_hz": 30, 
     "seed": 47,
     "maximum_unit_capacity": 5000
 }
