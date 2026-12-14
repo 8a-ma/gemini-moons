@@ -3,7 +3,7 @@ namespace GeminiMoons.Core.Config;
 public sealed record UnitStats(
     double MassKg,
     int Armor,
-    int FireRateShotPerS,
+    int FireRateShotsPerS,
     double MaxVelocityMPS,
     double BroadcastRangeM,
     double DetectionRangeM,
